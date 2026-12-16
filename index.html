@@ -64,7 +64,7 @@
 
             <div class="container">
                 <div id="info-text">
-                    <p id="about-1">I'm Santiago Borgna, a backend software engineer based in Córdoba, Argentina. I build business systems in Java and Spring Boot and take them from client requirements to production, including an inventory and sales system and an e-commerce store used in production by a retail client.</p>
+                    <p id="about-1">I'm Santiago Borgna, a backend software engineer based in Córdoba, Argentina. I build products in Java and Spring Boot and take them from the idea to production. My main project is Sexto Hombre Fantasy, the fantasy game for Argentine basketball, which I designed, built and run on my own: it has 700+ active users across two leagues. I've also built an inventory and sales system and an e-commerce store used in production by a retail client.</p>
                     <p id="about-2">I currently work as a technical and functional consultant at GiGa Global, customizing Odoo ERP with Python. Earlier this year I designed and built a multi-tenant compliance platform for an environmental consultancy, with JWT authentication and role-based access. I'm now focusing on application security.</p>
                     <p id="about-3">I'm completing a B.Sc. in Software Engineering at Universidad Siglo 21 and I'm open to remote opportunities.</p>
                 </div>
@@ -77,6 +77,25 @@
             <h1 id="experience-title">EXPERIENCE</h1>
 
             <div class="experience-list">
+
+                <div class="job">
+                    <h3 id="exp0-role">Founder &amp; Full-Stack Developer</h3>
+                    <p class="job-meta"><strong>Sexto Hombre Fantasy</strong> · <span id="exp0-date">Apr 2026 – Present</span> · <span id="exp0-place">Own product, live since Sep 2026</span></p>
+                    <div class="job-stack">
+                        <span class="chip">Java 21</span>
+                        <span class="chip">Spring Boot</span>
+                        <span class="chip">Spring Security</span>
+                        <span class="chip">MySQL</span>
+                        <span class="chip">React</span>
+                        <span class="chip">Docker</span>
+                    </div>
+                    <ul>
+                        <li id="exp0-b1">Designed, built and operate on my own a fantasy basketball platform for the Liga Nacional and Liga Argentina, with 700+ active users, 1,000+ squads and 50+ public and private tournaments.</li>
+                        <li id="exp0-b2">Automated the game with a scraper and scheduled jobs that import stats, fixtures and prices from the official league site and score each round; 17 rounds run over 3 months.</li>
+                        <li id="exp0-b3">Implemented OAuth2 sign-in with JWT, rate limiting, caching and Mercado Pago payments for premium subscriptions (10+ paying users).</li>
+                        <li id="exp0-b4">Deployed the Spring Boot API with Docker on Railway and the React PWA on Vercel; I handle releases, monitoring and support.</li>
+                    </ul>
+                </div>
 
                 <div class="job">
                     <h3 id="exp1-role">Technical and Functional Consultant</h3>
@@ -142,8 +161,54 @@
 
             <div class="cards-container">
 
+                <div class="card featured">
+                    <div class="featured-media">
+                        <span class="featured-badge" id="shf-badge">Main project</span>
+                        <div class="featured-img-wrap"><img src="Images/sexto-hombre-fantasy.jpg" alt="Sexto Hombre Fantasy home page"></div>
+                        <div class="featured-stats">
+                            <div class="stat"><span class="stat-value">700+</span><span class="stat-label" id="shf-stat1">active users</span></div>
+                            <div class="stat"><span class="stat-value" id="shf-stat2-val">1,000+</span><span class="stat-label" id="shf-stat2">squads created</span></div>
+                            <div class="stat"><span class="stat-value">50+</span><span class="stat-label" id="shf-stat3">tournaments running</span></div>
+                            <div class="stat"><span class="stat-value">17</span><span class="stat-label" id="shf-stat4">rounds run in 2 leagues</span></div>
+                        </div>
+                    </div>
+
+                    <div class="featured-body">
+                        <h4 id="shf-title">Sexto Hombre Fantasy - Fantasy basketball platform</h4>
+                        <p class="description" id="shf-desc">The fantasy game for Argentine basketball. Users build squads with real players from the Liga Nacional and Liga Argentina, score points from every real game and compete in public and private tournaments. I designed, built and operate it on my own, from the idea to production.</p>
+
+                        <ul class="featured-highlights">
+                            <li id="shf-b1">Scraper and scheduled jobs that pull stats, fixtures and prices from the official league site, then close and score each round automatically.</li>
+                            <li id="shf-b2">Scoring engine, transfer market with budget rules, live drafts and head-to-head private leagues.</li>
+                            <li id="shf-b3">Google and Microsoft sign-in (OAuth2) with JWT and token revocation, plus per-endpoint rate limiting.</li>
+                            <li id="shf-b4">Premium subscriptions through Mercado Pago with webhook confirmation, and 10+ paying users.</li>
+                            <li id="shf-b5">Installable PWA with web push notifications and shareable images generated on canvas.</li>
+                        </ul>
+
+                        <div class="project-stack">
+                            <span class="chip">Java 21</span>
+                            <span class="chip">Spring Boot</span>
+                            <span class="chip">Spring Security</span>
+                            <span class="chip">OAuth2 / JWT</span>
+                            <span class="chip">MySQL</span>
+                            <span class="chip">jsoup</span>
+                            <span class="chip">Mercado Pago</span>
+                            <span class="chip">React</span>
+                            <span class="chip">Tailwind CSS</span>
+                            <span class="chip">Docker</span>
+                        </div>
+                        <p class="project-meta">2026 · <span class="status" id="shf-status">In production</span></p>
+
+                        <div class="card-actions">
+                            <a class="card-btn" id="shf-visit" href="https://www.sextohombrefantasy.com.ar/" target="_blank" rel="noopener noreferrer">Visit site</a>
+                            <a class="card-btn secondary" id="shf-code-back" href="https://github.com/SantiagoBorgna/lnb-fantasy" target="_blank" rel="noopener noreferrer">Backend code</a>
+                            <a class="card-btn secondary" id="shf-code-front" href="https://github.com/SantiagoBorgna/lnb-fantasy-frontend" target="_blank" rel="noopener noreferrer">Frontend code</a>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="card">
-                    <h4 id="project1-title">BIO HUB — Compliance tracking platform</h4>
+                    <h4 id="project1-title">BIO HUB - Compliance tracking platform</h4>
                     <p class="description" id="project1-desc">Multi-tenant web platform for an environmental consultancy in Córdoba, replacing an Excel-based process. Each client and the admin see their compliance status and the next tasks required by provincial regulations. REST API with JWT authentication, role-based access and per-client data isolation. Built during my professional internship; the consultancy has the demo and has not yet moved it to production.</p>
 
                     <div class="project-stack">
@@ -160,7 +225,7 @@
                 </div>
 
                 <div class="card">
-                    <h4 id="project2-title">El Arca Home — E-commerce</h4>
+                    <h4 id="project2-title">El Arca Home - E-commerce</h4>
                     <img src="Images/arca-store.png" alt="El Arca Home online store">
                     <p class="description" id="project2-desc">Online store for a home goods retailer: product catalog, cart, stock control and an admin backend on a Spring Boot REST API with a MySQL database. Live in production.</p>
 
@@ -182,7 +247,7 @@
                 </div>
 
                 <div class="card">
-                    <h4 id="project3-title">El Arca Home — Inventory system</h4>
+                    <h4 id="project3-title">El Arca Home - Inventory system</h4>
                     <img src="Images/arca-inventory.png" alt="El Arca Home inventory system">
                     <p class="description" id="project3-desc">Desktop application for managing inventory and daily sales across multiple branches: real-time stock synchronization, multiple payment methods, customer account tracking and reporting. In daily use by the client.</p>
 
@@ -244,7 +309,10 @@
                         <p>Spring Security</p>
                         <p>JWT</p>
                         <p>Spring Data JPA / Hibernate</p>
+                        <p>OAuth2</p>
                         <p>REST APIs</p>
+                        <p>Caffeine cache</p>
+                        <p>Web scraping (jsoup)</p>
                         <p>Flyway</p>
                         <p>MapStruct</p>
                     </div>
@@ -253,6 +321,11 @@
                         <h3 id="stack-frontend">Frontend</h3>
                         <hr>
                         <p>React</p>
+                        <p>Vite</p>
+                        <p>Tailwind CSS</p>
+                        <p>Zustand</p>
+                        <p>TanStack Query</p>
+                        <p>PWA</p>
                         <p>HTML / CSS / JS</p>
                     </div>
 
@@ -268,6 +341,7 @@
                         <hr>
                         <p>Git / GitHub</p>
                         <p>Docker</p>
+                        <p>Railway / Vercel</p>
                         <p>Maven</p>
                         <p>Postman</p>
                         <p>Agile / Scrum</p>
