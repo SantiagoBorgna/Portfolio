@@ -499,13 +499,20 @@ p{
 }
 
 .card.featured .project-stack,
-.card.featured .project-meta,
-.card.featured .card-actions{
-    text-align: left;
+.card.featured .project-meta{
+    text-align: center;
 }
 
-.card.featured .card-btn:first-child{
-    margin-left: 0;
+.card.featured .card-actions{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.card.featured .card-btn{
+    margin: 0;
+    white-space: nowrap;
 }
 
 /* Data */
@@ -772,6 +779,10 @@ p{
 
     .featured-stats{
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card.featured .card-actions{
+        flex-wrap: wrap;
     }
 
     /* Data */
